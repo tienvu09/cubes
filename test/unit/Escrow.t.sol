@@ -4,7 +4,6 @@ pragma solidity 0.8.20;
 import {Test, console, Vm, stdError} from "forge-std/Test.sol";
 
 import {DeployEscrow} from "../../script/DeployEscrow.s.sol";
-import {Factory} from "../../src/escrow/Factory.sol";
 import {Escrow} from "../../src/escrow/Escrow.sol";
 
 import {MockERC20} from "../mock/MockERC20.sol";
@@ -76,8 +75,6 @@ contract EscrowTest is Test {
         erc721Mock = MockERC721(erc721);
         erc1155Mock = MockERC1155(erc1155);
     }
-
-    function testCreateEscrow() public {}
 
     ///////////////////////////////////////////////////////////////////////
     //////////////////////////// DEPOSIT //////////////////////////////////
